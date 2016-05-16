@@ -44,7 +44,7 @@ to the 'VM arguments' section. Click 'Apply' (to ensure this setup is saved) and
 
 The screenshot below shows this parameter setup.
 
-[[CulturalDimensionsEclipseMemoryConfiguration.jpg]]
+[[images/EclipseMemoryConfiguration.jpg]]
 
 6. For repeated runs simply right-click on the Main.java file, select 'Run As' and 'Java Application' in the context menu. In case of OutOfMemory errors (shown in the Eclipse console window) double-check the settings undertaken in step 5. Parameterization for the application is done in Main.java (for general group definitions) and CulturalIndividual.clj (for weights of cultural dimensions and rejections).
 
