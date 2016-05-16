@@ -1,8 +1,3 @@
----
-title: Main Page
-permalink: /Main_Page/
----
-
 **Micro-agent platform µ²**
 ===========================
 
