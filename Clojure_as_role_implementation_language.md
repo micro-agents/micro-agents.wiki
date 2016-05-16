@@ -1,7 +1,3 @@
----
-title: Clojure as role implementation language
-permalink: /Clojure_as_role_implementation_language/
----
 
 Clojure is an alternative role and environment implementation language to native Java in µ².
 
@@ -36,21 +32,21 @@ Role implementations in Clojure merely demand for the implementation of a (recei
 
 The code below shows a simple example setting a variable called round to 1 upon initialization.
 
-[<File:CodeCljRoleExample.jpg>](/File:CodeCljRoleExample.jpg "wikilink")
+[[images/CodeCljRoleExample.jpg]]
 
 The according clj script file "ExampleRole.clj" in the roleCljScript folder is shown below. It prints a received message in the console and sends a response message to the sender containing the text "RECEIVED" in the performative field (to show the flexibility of message fields usage).
 
-[<File:CodeCljRoleScript.jpg>](/File:CodeCljRoleScript.jpg "wikilink")
+[[images/CodeCljRoleScript.jpg]]
 
 The initialization code is shown in the code snippet below.
 
-[<File:CodeCljRoleInitialization.jpg>](/File:CodeCljRoleInitialization.jpg "wikilink")
+[[images/CodeCljRoleInitialization.jpg]]
 
 In order to run the script it Clojure needs to be activated (as either done in the configuration file or in-code as shown in the code snippet). After initializing the agents the Clojure console REPL can be initialized to allow interactive introspection into agents respectively roles.
 
-As all Clojure instances share the same JVM memory (and as such in theory can directly access other agent's memory) agents implemented in Clojure are separated by their namespaces. The general namespace is the namespace user. Applications might further define specific namespaces. The namespace for individual agents is set up according to the pattern user.<agent name>ns (with <agent name> as registered agent name). More in-depth examples (including tutorial-like screenshots) for this interactive introspection is given in the context of the [Cultural Dimensions Simulation](/Cultural_Dimensions_Simulation "wikilink"). This application also shows a comprehensive role implementation using Clojure (and further exploits the feature of Clojure method invocation from Java (see behave function)) and is a useful reference for more detailed implementation concerns than discussed here.
+As all Clojure instances share the same JVM memory (and as such in theory can directly access other agent's memory) agents implemented in Clojure are separated by their namespaces. The general namespace is the namespace user. Applications might further define specific namespaces. The namespace for individual agents is set up according to the pattern user.<agent name>ns (with <agent name> as registered agent name). More in-depth examples (including tutorial-like screenshots) for this interactive introspection is given in the context of the [[Cultural Dimensions Simulation|Cultural_Dimensions_Simulation]]. This application also shows a comprehensive role implementation using Clojure (and further exploits the feature of Clojure method invocation from Java (see behave function)) and is a useful reference for more detailed implementation concerns than discussed here.
 
-An example for an application making use of Clojure as environment implementation language is the [Talking Ants Application](/Talking_Ants_Application "wikilink"). Its agents are implemented in Java but the environment is fully held in Clojure which represents the alternative use of Clojure in µ². Key difference in Clojure-based environment implementations is that individual agents hold reference to the environment namespace - and as such can access and modify it concurrently. For detailed introduction for its use please refer to the provided code.
+An example for an application making use of Clojure as environment implementation language is the [[Talking Ants Application|Talking_Ants_Application]]. Its agents are implemented in Java but the environment is fully held in Clojure which represents the alternative use of Clojure in µ². Key difference in Clojure-based environment implementations is that individual agents hold reference to the environment namespace - and as such can access and modify it concurrently. For detailed introduction for its use please refer to the provided code.
 
 **ClojureConnector management**
 
@@ -59,5 +55,3 @@ The ClojureConnector allows a more comprehensive management of the Clojure compo
 The ClojureConnector is typically started lazy but can be enforced using startPlatform(). Further functions include the running of the post-initialization script (which needs to be specified using setPostInitScript() (see above)) after all other functionality has been initialized (runPostInitScript()). Last but not least to mention are startConsoleREPL() (to start a console-based REPL) and startNetworkREPL() (which optionally allows the specification of a network port) to connect to the REPL via network.
 
 Please be aware that after starting the console-based REPL no further Java commands will be executed. So it must be started last in the application main method.
-
-[Category:MicroPlatform](/Category:MicroPlatform "wikilink")
