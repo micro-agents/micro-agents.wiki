@@ -1,7 +1,3 @@
----
-title: Getting started
-permalink: /Getting_started/
----
 
 Instructions for the installation of the micro-agent platform µ² are provided here. It is assumed that Eclipse is used as development environment. Other IDEs should equally work with the platform but have not been tested.
 
@@ -16,7 +12,7 @@ As mentioned the instructions assume a downloaded and installed version of the E
 
 If those requirements (Java and Eclipse installation) are met, take the following steps to get started with the micro-agents framework:
 
-1. Download the latest stable release from [<https://github.com/micro-agents/micro-agents/releases>](https://github.com/micro-agents/micro-agents/releases) (which essentially is a zip file) and unpack it to a folder of your choice. It contains the necessary [3rd Party Libraries](/3rd_Party_Libraries "wikilink") dependencies in the 'libs' subfolder.
+1. Download the latest stable release from [<https://github.com/micro-agents/micro-agents/releases>](https://github.com/micro-agents/micro-agents/releases) (which essentially is a zip file) and unpack it to a folder of your choice. It contains the necessary [[3rd Party Libraries|3rd_Party_Libraries]] dependencies in the 'libs' subfolder.
 
 2. Start Eclipse and create a Java project. To do this click on menu 'File', then click 'New' --\> 'Java Project'. Enter an arbitrary name (e.g. 'SampleMicroAgentApp') and click on 'Finish'.
 
@@ -24,7 +20,10 @@ If those requirements (Java and Eclipse installation) are met, take the followin
 
 The following screenshots highlight those steps.
 
-[<File:SampleProjectBuildPath0.jpg>](/File:SampleProjectBuildPath0.jpg "wikilink") [<File:SampleProjectBuildPath1.jpg>](/File:SampleProjectBuildPath1.jpg "wikilink") [<File:SampleProjectBuildPath2.jpg>](/File:SampleProjectBuildPath2.jpg "wikilink") [<File:SampleProjectBuildPath3.jpg>](/File:SampleProjectBuildPath3.jpg "wikilink")
+[[images/SampleProjectBuildPath0.jpg]]
+[[images/SampleProjectBuildPath1.jpg]]
+[[images/SampleProjectBuildPath2.jpg]]
+[[images/SampleProjectBuildPath3.jpg]]
 
 4. Add the necessary libraries to the classpath. To do that, right-click on the Project folder and select 'Build Path', 'Add External Archives ...'. In the selection window, navigate to the 'libs' folder of the unpacked release and select all contained jar files.
 
@@ -32,8 +31,6 @@ The following screenshots highlight those steps.
 
 The project structure should then look similar to the following screenshot (Note that specific file names, number of files and version information of dependencies might change over time).
 
-[<File:SampleProjectComplete.jpg>](/File:SampleProjectComplete.jpg "wikilink")
+[[images/SampleProjectComplete.jpg]]
 
-The micro-agent framework is now ready for the use with applications or the development of own applications. Instructions on how to create own micro-agent applications as well as existing applications can be found on the [Main Page](/Main_Page "wikilink").
-
-[Category:MicroPlatform](/Category:MicroPlatform "wikilink")
+The micro-agent framework is now ready for the use with applications or the development of own applications. Instructions on how to create own micro-agent applications as well as existing applications can be found on the [[Main Page|Home]].
