@@ -28,4 +28,4 @@ Setup & Development
 Contact
 -------
 
-Please raise any concerns with platform or applications to the address ![SupportAddress.jpg](https://github.com/micro-agents/micro-agents/wiki/SupportAddress.jpg) 
+Please raise any concerns with platform or applications to the address [[images/supportAddress.jpg]]
