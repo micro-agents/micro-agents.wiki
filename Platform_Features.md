@@ -12,4 +12,4 @@ The features of the platform include:
     -   [[3 serialization types|Developing_micro-agent_applications#Platform_Configuration_Options]] (Java, compatibility version of Java, XML)
     -   [[Network discovery of platforms|Developing_micro-agent_applications#Network_Discovery]]
 -   [[Validation for messages|Message_Validator]]
--   [[Lazy initialization of platform componentsDeveloping_micro-agent_applications#Platform_Configuration_Options]]
+-   [[Lazy initialization of platform components|Developing_micro-agent_applications#Platform_Configuration_Options]]
